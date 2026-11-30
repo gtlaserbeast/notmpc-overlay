@@ -20,6 +20,7 @@ CRATES="
 	glob@0.3.4
 	hashbrown@0.17.1
 	indexmap@2.14.2
+	itoa@1.0.19
 	libc@0.2.191
 	libloading@0.8.9
 	log@0.4.34
@@ -42,6 +43,7 @@ CRATES="
 	serde@1.0.229
 	serde_core@1.0.229
 	serde_derive@1.0.229
+	serde_json@1.0.154
 	serde_spanned@1.1.2
 	shlex@2.0.1
 	strength_reduce@0.2.4
@@ -55,6 +57,7 @@ CRATES="
 	unicode-width@0.2.3
 	windows-link@0.2.1
 	winnow@1.0.4
+	zmij@1.0.23
 "
 
 LLVM_COMPAT=( {19..23} )
